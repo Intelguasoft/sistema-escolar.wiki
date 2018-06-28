@@ -191,8 +191,3 @@ El comando remove sirve para eliminar alguna dependencia que ya no utilicemos, d
 ```bash
 $ php composer remove vendor/package
 ```
-
-
-> “Los que pueden, lo hacen; los que no, sólo saben quejarse.”
-
-**_[@intelguasoft](https://twitter.com/Intelguasoft)_**
