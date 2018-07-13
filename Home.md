@@ -1,5 +1,5 @@
 # SISTEMA ESCOLAR
-### En este apartado encontrara todo el proceso de creación del sistema denominado "SISTEMA ESCOLAR", incluyendo todos los pasos utilizados en la codificación y demas recursos utilizados.
+En este apartado encontrara todo el proceso de creación del sistema denominado **"SISTEMA ESCOLAR"**, incluyendo todos los pasos utilizados en la codificación y demas recursos utilizados.
 
 > “Hablar es barato. Enséñame el código.”
 
