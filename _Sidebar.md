@@ -1,18 +1,18 @@
 [Diagrama Entidad/Relación (ER)](diagrama-er)
 ---
-[Base de datos y más](url)
+[Base de datos y más](bbdd)
 ---
-[Request / Response](url)
+[Request / Response](request-response)
 ---
-[HTTP](url)
+[HTTP](http)
 ---
-[MVC](url)
+[MVC](mvc)
 ---
-[JavaScript Object Notation (JSON)](url)
+[Extensible Markup Language (XML)](xml)
 ---
-[REpresentational State Transfer (REST)](url)
+[JavaScript Object Notation (JSON)](json)
 ---
-[Simple Object Access Protocol (SOAP)](url)
+[REpresentational State Transfer (REST)](rest)
 ---
-[Extensible Markup Language (XML)](url)
+[Simple Object Access Protocol (SOAP)](soap)
 ---
