@@ -1,10 +1,17 @@
 [Diagrama Entidad/Relación (ER)](diagrama-er)
-Base de datos y más.
-Request / Response
-HTTP
-Verbos HTTP
-MVC
-JavaScript Object Notation (JSON)
-REpresentational State Transfer (REST)
-Simple Object Access Protocol (SOAP)
-Extensible Markup Language (XML)
+
+[Base de datos y más](url)
+
+[Request / Response](url)
+
+[HTTP](url)
+
+[MVC](url)
+
+[JavaScript Object Notation (JSON)](url)
+
+[REpresentational State Transfer (REST)](url)
+
+[Simple Object Access Protocol (SOAP)](url)
+
+[Extensible Markup Language (XML)](url)
